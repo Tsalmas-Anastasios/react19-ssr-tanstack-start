@@ -12,7 +12,12 @@ import { configs as typeScriptConfigs } from 'typescript-eslint';
 
 export default defineConfig([
     {
-        ignores: ['docs/**/*', '**/{build,coverage,dist,generated,.nx,.turbo}', '**/*.generated.*'],
+        ignores: [
+            'docs/**/*',
+            '**/{build,coverage,dist,generated,.nx,.turbo}',
+            '**/*.generated.*',
+            'src/routeTree.gen.ts',
+        ],
     },
     {
         files: ['**/*.{js,jsx,ts,tsx}'],
