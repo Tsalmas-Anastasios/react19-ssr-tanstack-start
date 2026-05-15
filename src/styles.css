@@ -1,0 +1,6 @@
+/* eslint-disable css/no-invalid-properties */
+html,
+body {
+    background-color: var(--app-bg);
+    color: var(--app-text);
+}
