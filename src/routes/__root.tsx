@@ -12,6 +12,8 @@ import { TanStackRouterDevtoolsPanel } from '@tanstack/react-router-devtools';
 import { Provider } from 'jotai';
 import { useHydrateAtoms } from 'jotai/utils';
 
+import { GenericErrorComponent } from '~/components/generic-error-component.component';
+import { NotFoundComponent } from '~/components/not-found.component';
 import { authUserAtom } from '~/state/auth.atoms';
 
 import appCss from '../styles.css?url';
@@ -36,6 +38,8 @@ export const Route = createRootRouteWithContext<RouterContext>()({
         links: [{ rel: 'stylesheet', href: appCss }],
     }),
     component: RootComponent,
+    errorComponent: GenericErrorComponent,
+    notFoundComponent: NotFoundComponent
 });
 
 function RootComponent() {
