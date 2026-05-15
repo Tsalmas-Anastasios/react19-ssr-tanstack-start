@@ -39,7 +39,7 @@ export const Route = createRootRouteWithContext<RouterContext>()({
     }),
     component: RootComponent,
     errorComponent: GenericErrorComponent,
-    notFoundComponent: NotFoundComponent
+    notFoundComponent: NotFoundComponent,
 });
 
 function RootComponent() {
