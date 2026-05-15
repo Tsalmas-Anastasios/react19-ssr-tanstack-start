@@ -1,0 +1,2 @@
+nvm use
+concurrently --kill-others-on-fail --names "LINT,FORMAT,TYPECHECKING" -c auto "npm run lint" "npm run format" "npm run tsc"
