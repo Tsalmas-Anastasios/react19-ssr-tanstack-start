@@ -1,22 +1,13 @@
 import '@mantine/core/styles.css';
 import '@mantine/notifications/styles.css';
 
-import {
-    ColorSchemeScript,
-    mantineHtmlProps,
-    MantineProvider,
-} from '@mantine/core';
+import { ColorSchemeScript, mantineHtmlProps, MantineProvider } from '@mantine/core';
 import { Notifications } from '@mantine/notifications';
 import { TanStackDevtools } from '@tanstack/react-devtools';
 import { formDevtoolsPlugin } from '@tanstack/react-form-devtools';
 import type { QueryClient } from '@tanstack/react-query';
 import { ReactQueryDevtoolsPanel } from '@tanstack/react-query-devtools';
-import {
-    createRootRouteWithContext,
-    HeadContent,
-    Outlet,
-    Scripts,
-} from '@tanstack/react-router';
+import { createRootRouteWithContext, HeadContent, Outlet, Scripts } from '@tanstack/react-router';
 import { TanStackRouterDevtoolsPanel } from '@tanstack/react-router-devtools';
 import { Provider } from 'jotai';
 import { useHydrateAtoms } from 'jotai/utils';
@@ -54,9 +45,7 @@ function RootComponent() {
         <Provider>
             <HydrateAtoms initialValues={[[authUserAtom, username]]}>
                 <RootDocument>
-                    <MantineProvider
-                        defaultColorScheme="auto"
-                    >
+                    <MantineProvider defaultColorScheme="auto">
                         <Notifications />
                         <Outlet />
                     </MantineProvider>
@@ -78,11 +67,7 @@ function HydrateAtoms({
     return children;
 }
 
-function RootDocument({
-    children,
-}: {
-    children: React.ReactNode;
-}) {
+function RootDocument({ children }: { children: React.ReactNode }) {
     return (
         <html {...mantineHtmlProps}>
             <head>
