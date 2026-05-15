@@ -1,2 +1,12 @@
-nvm use
+export NVM_DIR="$HOME/.nvm"
+
+if [ -s "$NVM_DIR/nvm.sh" ]; then
+  . "$NVM_DIR/nvm.sh"
+else
+  echo "nvm not found. Please install nvm or check NVM_DIR."
+  exit 1
+fi
+
+nvm use --silent
+
 concurrently --kill-others-on-fail --names "LINT,FORMAT,TYPECHECKING" -c auto "npm run lint" "npm run format" "npm run tsc"
