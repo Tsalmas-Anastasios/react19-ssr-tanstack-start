@@ -25,9 +25,9 @@
     "type": "module",
     "main": "index.js",
     "scripts": {
-        "front:dev": "vite dev --port 3000",
-        "front:build": "vite build",
-        "front:preview": "vite preview",
+        "client:dev": "vite dev --port 3000",
+        "client:build": "vite build",
+        "client:preview": "vite preview",
         "format": "prettier . --check",
         "format:fix": "prettier . --write",
         "lint": "eslint .",
