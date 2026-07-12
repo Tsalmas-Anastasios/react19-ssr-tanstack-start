@@ -1,6 +1,6 @@
 {
     "name": "react19-ssr-tanstack-start",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "description": "Template for SSR Client project using Node, React, Tanstack START, Tanstack Router, Tanstack Query, Jotai (for state management), Mantine for UI Framework and vite with possibility to implement TailwindCSS inside",
     "keywords": [
         "react",
