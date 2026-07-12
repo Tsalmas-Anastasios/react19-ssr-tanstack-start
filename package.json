@@ -28,6 +28,7 @@
         "client:dev": "vite dev --port 3000",
         "client:build": "vite build",
         "client:preview": "vite preview",
+        "client:prod:start": "node ./run-production.mjs",
         "format": "prettier . --check",
         "format:fix": "prettier . --write",
         "lint": "eslint .",
